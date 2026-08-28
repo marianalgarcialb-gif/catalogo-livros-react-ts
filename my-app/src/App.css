@@ -1,0 +1,66 @@
+.app {
+  width: min(100% - 32px, 820px);
+  margin: 0 auto;
+  padding: 56px 0 72px;
+}
+
+.app__header {
+  margin-bottom: 28px;
+}
+
+.app__label {
+  margin: 0 0 8px;
+  color: #765431;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.app__header h1 {
+  margin: 0;
+  color: #292018;
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(2.25rem, 7vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.app__header > p:last-child {
+  max-width: 620px;
+  margin: 14px 0 0;
+  color: #6b6259;
+  font-size: 1.03rem;
+  line-height: 1.65;
+}
+
+.app__feedback:empty {
+  display: none;
+}
+
+.app__message {
+  margin: 0 0 20px;
+  padding: 13px 16px;
+  border: 1px solid;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.app__message--error {
+  border-color: #e4b5ad;
+  color: #842f25;
+  background: #fff0ed;
+}
+
+.app__message--success {
+  border-color: #b8d4bc;
+  color: #315e39;
+  background: #edf8ef;
+}
+
+@media (max-width: 600px) {
+  .app {
+    width: min(100% - 24px, 820px);
+    padding: 34px 0 48px;
+  }
+}

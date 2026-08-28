@@ -1,0 +1,117 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 21px 22px;
+  border: 1px solid #e0d8cd;
+  border-left: 5px solid #82603d;
+  border-radius: 12px;
+  background: #fffdfa;
+  box-shadow: 0 6px 20px rgb(58 44 31 / 6%);
+}
+
+.content {
+  min-width: 0;
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  padding: 0;
+  border: 0;
+  color: #62584e;
+  background: transparent;
+  font-size: 0.72rem;
+  font-weight: 800;
+  transition: opacity 160ms ease;
+}
+
+.toggle:hover:not(:disabled) {
+  color: #3d352d;
+}
+
+.toggle:disabled {
+  cursor: wait;
+  opacity: 0.62;
+}
+
+.toggleTrack {
+  position: relative;
+  width: 36px;
+  height: 20px;
+  border-radius: 999px;
+  background: #c9bcae;
+  transition: background 160ms ease;
+}
+
+.toggleTrackActive {
+  background: #4f7a57;
+}
+
+.toggleThumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 25%);
+  transition: transform 160ms ease;
+}
+
+.toggleTrackActive .toggleThumb {
+  transform: translateX(16px);
+}
+
+.item h3 {
+  margin: 0 0 5px;
+  color: #302820;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.16rem;
+  overflow-wrap: anywhere;
+}
+
+.item p {
+  margin: 0;
+  color: #756b61;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.removeButton {
+  flex-shrink: 0;
+  padding: 9px 13px;
+  border: 1px solid #d9aca4;
+  border-radius: 8px;
+  color: #8a3328;
+  background: #fff6f4;
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.removeButton:hover:not(:disabled) {
+  border-color: #bd7166;
+  background: #fee9e5;
+}
+
+.removeButton:disabled {
+  cursor: wait;
+  opacity: 0.62;
+}
+
+@media (max-width: 520px) {
+  .item {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .removeButton {
+    align-self: flex-start;
+  }
+}
